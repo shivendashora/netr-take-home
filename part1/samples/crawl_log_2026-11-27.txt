@@ -1,0 +1,67 @@
+10:46:21 Ready. Now type any keyword in Zepto's search box and press Enter.
+10:46:25 captured the app's search headers. Sending ONE test search...
+10:46:25 TEST OK (30 products). Crawling 3 localities x 10 keywords...
+10:46:28 Koramangala: store 796c71f3-568e-4d6d-8767-87285ad4f23a (BLR-BTM Layout Network-3)
+10:46:30 Koramangala | protein bar | page 0: 30 products
+10:46:33 Koramangala | protein bar | page 1: 30 products
+10:46:35 Koramangala | peanut butter | page 0: 30 products
+10:46:37 Koramangala | peanut butter | page 1: 30 products
+10:46:40 Koramangala | greek yogurt | page 0: 30 products
+10:46:42 Koramangala | greek yogurt | page 1: 28 products
+10:46:45 Koramangala | cold coffee | page 0: 30 products
+10:46:48 Koramangala | cold coffee | page 1: 30 products
+10:46:50 Koramangala | energy drink | page 0: 30 products
+10:46:53 Koramangala | energy drink | page 1: 30 products
+10:46:56 Koramangala | dark chocolate | page 0: 30 products
+10:46:59 Koramangala | dark chocolate | page 1: 30 products
+10:47:02 Koramangala | muesli | page 0: 29 products
+10:47:05 Koramangala | muesli | page 1: 30 products
+10:47:08 Koramangala | ice cream | page 0: 30 products
+10:47:11 Koramangala | ice cream | page 1: 30 products
+10:47:14 Koramangala | chips | page 0: 30 products
+10:47:17 Koramangala | chips | page 1: 29 products
+10:47:20 Koramangala | paneer | page 0: 29 products
+10:47:23 Koramangala | paneer | page 1: 30 products
+10:47:25 Whitefield: store 03b26203-507f-4489-b0ff-b34eb42a2215 (BLR-Brookfield Network-2)
+10:47:28 Whitefield | protein bar | page 0: 30 products
+10:47:31 Whitefield | protein bar | page 1: 30 products
+10:47:34 Whitefield | peanut butter | page 0: 30 products
+10:47:36 Whitefield | peanut butter | page 1: 30 products
+10:47:38 Whitefield | greek yogurt | page 0: 29 products
+10:47:40 Whitefield | greek yogurt | page 1: 30 products
+10:47:42 Whitefield | cold coffee | page 0: 30 products
+10:47:44 Whitefield | cold coffee | page 1: 30 products
+10:47:47 Whitefield | energy drink | page 0: 30 products
+10:47:49 Whitefield | energy drink | page 1: 30 products
+10:47:52 Whitefield | dark chocolate | page 0: 30 products
+10:47:54 Whitefield | dark chocolate | page 1: 30 products
+10:47:57 Whitefield | muesli | page 0: 29 products
+10:48:00 Whitefield | muesli | page 1: 30 products
+10:48:02 Whitefield | ice cream | page 0: 30 products
+10:48:04 Whitefield | ice cream | page 1: 30 products
+10:48:06 Whitefield | chips | page 0: 30 products
+10:48:08 Whitefield | chips | page 1: 29 products
+10:48:11 Whitefield | paneer | page 0: 30 products
+10:48:13 Whitefield | paneer | page 1: 30 products
+10:48:16 Yelahanka: store 779c2c0e-a826-463f-8019-78b46a6e6498 (BLR-Nehru Nagar)
+10:48:18 Yelahanka | protein bar | page 0: 30 products
+10:48:21 Yelahanka | protein bar | page 1: 30 products
+10:48:23 Yelahanka | peanut butter | page 0: 30 products
+10:48:25 Yelahanka | peanut butter | page 1: 30 products
+10:48:28 Yelahanka | greek yogurt | page 0: 29 products
+10:48:30 Yelahanka | greek yogurt | page 1: 23 products
+10:48:33 Yelahanka | cold coffee | page 0: 30 products
+10:48:36 Yelahanka | cold coffee | page 1: 30 products
+10:48:38 Yelahanka | energy drink | page 0: 30 products
+10:48:41 Yelahanka | energy drink | page 1: 30 products
+10:48:43 Yelahanka | dark chocolate | page 0: 30 products
+10:48:45 Yelahanka | dark chocolate | page 1: 30 products
+10:48:48 Yelahanka | muesli | page 0: 29 products
+10:48:50 Yelahanka | muesli | page 1: 30 products
+10:48:53 Yelahanka | ice cream | page 0: 30 products
+10:48:55 Yelahanka | ice cream | page 1: 30 products
+10:48:58 Yelahanka | chips | page 0: 30 products
+10:49:00 Yelahanka | chips | page 1: 30 products
+10:49:02 Yelahanka | paneer | page 0: 29 products
+10:49:04 Yelahanka | paneer | page 1: 30 products
+10:49:05 DONE: 60 pages, 0 failed. Data + log files downloaded to your Downloads folder.

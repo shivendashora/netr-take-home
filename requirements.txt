@@ -1,0 +1,3 @@
+# One virtual env for the whole take-home.
+# Part 2 uses only the Python standard library so far.
+-r part1/requirements.txt

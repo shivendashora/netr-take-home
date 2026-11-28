@@ -1,0 +1,8 @@
+session.json
+*.tmp
+__pycache__/
+*.har
+cookies.txt
+session_ids.json
+browser_headers.json
+browser_dumps/

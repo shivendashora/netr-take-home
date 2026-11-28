@@ -1,0 +1,1 @@
+curl_cffi==0.17.0   # Chrome-like HTTP client used by `zepto_crawler.py crawl`

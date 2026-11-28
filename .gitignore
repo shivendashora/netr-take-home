@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and local session files (never commit)
+.env
+*.har
+cookies.txt
+session*.json
+browser_headers.json
+browser_dumps/
+
+# Node
+node_modules/
+
+# Netr's own take-home material (reviewers already have it)
+Netr — Founding Engineer take-home/
+
+# Part 2 is committed separately once it's finished
+part2/
