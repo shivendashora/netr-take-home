@@ -1,0 +1,14 @@
+{"id": "visibility_yesterday", "question": "How visible were we yesterday?", "checks": [{"number": [26.0, 32.6], "tol": 0.6}]}
+{"id": "trend", "question": "Is our visibility going up or down?", "checks": [{"text": ["down", "fell", "declin", "drop", "lower", "slipp"]}, {"number": [26.0, 29.6, 27.8, 32.6, 36.9], "tol": 0.6}]}
+{"id": "protein_bar_week", "question": "How did we do on protein bar this week?", "checks": [{"number": [27.4, 35.7], "tol": 0.6}, {"text": ["Brawn"]}]}
+{"id": "competitor", "question": "Which competitor is gaining on us, and where?", "checks": [{"text": ["Brawn"]}, {"text": ["Bengaluru"]}, {"text": ["protein bar", "energy bar"]}]}
+{"id": "out_of_stock", "question": "Is anything out of stock that shouldn't be?", "checks": [{"text": ["Protein Bar Small", "P001"]}, {"text": ["Whitefield", "S04"]}, {"text": ["Jayanagar", "S05"]}, {"text": ["2026-11-11", "11 nov", "nov 11", "november 11", "11 november", "11th", "11/11"]}]}
+{"id": "why_store", "question": "Why did we lose ground on protein bar in Whitefield?", "checks": [{"text": ["Brawn"]}, {"text": ["stock"]}]}
+{"id": "sponsored_city", "question": "What was our sponsored share in Pune yesterday?", "checks": [{"number": [4.8], "tol": 0.6}]}
+{"id": "store_keyword_day", "question": "What was our organic share for oats at Kothrud on 5 November?", "checks": [{"number": [33.3], "tol": 0.6}]}
+{"id": "city_compare", "question": "Compare our organic share in Bengaluru and Pune this week.", "checks": [{"number": [33.0], "tol": 0.6}, {"number": [37.3], "tol": 0.6}]}
+{"id": "competitor_ads", "question": "What share of the ad slots did Brawn hold on protein bar in Bengaluru yesterday?", "checks": [{"number": [100.0], "tol": 0.6}]}
+{"id": "top_slot", "question": "Who was in position 1 for peanut butter at HSR Layout yesterday, and was it an ad?", "checks": [{"text": ["Nutrova"]}, {"text": ["sponsored", " ad"]}]}
+{"id": "gaps", "question": "Is there any data we couldn't measure?", "checks": [{"text": ["2026-11-09", "9 nov", "nov 9", "november 9", "9 november", "9th", "9/11"]}, {"text": ["page 2", "pages 2", "deeper", "positions 9", "beyond the first screen"]}]}
+{"id": "alias_store", "question": "How did Indiranagar 100ft Rd do yesterday?", "checks": [{"text": ["S03", "Indiranagar"]}, {"text": ["same store", "duplicate", "alias", "same as"]}, {"number": [28.4, 34.8], "tol": 0.6}]}
+{"id": "empty_search", "question": "What's our share on matcha powder in Pune?", "checks": [{"text": ["no results", "no products", "returned 0", "returns no", "nothing", "empty", "no listings", "isn't sold", "not sold", "not available", "doesn't return"]}, {"not_text": ["share is 0%", "share was 0%", "0.0% share"]}]}

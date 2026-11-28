@@ -1,0 +1,3911 @@
+[
+ {
+  "id": "visibility_yesterday",
+  "question": "How visible were we yesterday?",
+  "checks": [
+   {
+    "number": [
+     26.0,
+     32.6
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": "Our first\u2011screen visibility yesterday was **26.0\u202f% overall** (organic\u202f32.6\u202f%, sponsored\u202f6.2\u202f%, sellable\u202f23.6\u202f%). This covers all stores, all keywords and the full day, based on 127 measured searches (5 searches returned no results).",
+  "passed": true,
+  "grading": [
+   {
+    "check": "number one of [26.0, 32.6]",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "period": "yesterday"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-14",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 26.0,
+       "organic": 32.6,
+       "sponsored": 6.2,
+       "sellable": 23.6
+      },
+      "searches_measured": 127,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 5
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "trend",
+  "question": "Is our visibility going up or down?",
+  "checks": [
+   {
+    "text": [
+     "down",
+     "fell",
+     "declin",
+     "drop",
+     "lower",
+     "slipp"
+    ]
+   },
+   {
+    "number": [
+     26.0,
+     29.6,
+     27.8,
+     32.6,
+     36.9
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": "Our first\u2011screen visibility is down \u2013\u202f27.8\u202f% this week versus 29.6\u202f% last week (\u20111.9\u202fpts), and it was 26\u202f% yesterday compared with 30\u202f% a week ago. The drop is driven mainly by competitor Brawn\u2019s aggressive ad spend (taking many slots on protein\u2011bar and energy\u2011bar searches) and by our own out\u2011of\u2011stock issue on the Peakfuel Chocolate Protein Bar in Whitefield and Jayanagar since\u202f11\u202fNov.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['down', 'fell', 'declin', 'drop']",
+    "ok": true
+   },
+   {
+    "check": "number one of [26.0, 29.6, 27.8, 32.6, 36.9]",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "period": "this_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-08",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 27.8,
+       "organic": 34.8,
+       "sponsored": 6.6,
+       "sellable": 25.3
+      },
+      "searches_measured": 889,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 35
+     }
+    }
+   },
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "period": "this_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-08",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 27.8,
+       "organic": 34.8,
+       "sponsored": 6.6,
+       "sellable": 25.3
+      },
+      "searches_measured": 889,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 35
+     }
+    }
+   },
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "period": "last_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-01",
+      "2026-11-07"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 29.6,
+       "organic": 36.9,
+       "sponsored": 7.8,
+       "sellable": 27.0
+      },
+      "searches_measured": 889,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 35
+     }
+    }
+   },
+   {
+    "tool": "get_morning_brief",
+    "input": {},
+    "output": {
+     "brand": "Peakfuel",
+     "latest_day": "2026-11-14",
+     "kpis": {
+      "all": {
+       "yesterday": 26.0,
+       "last_week": 29.6,
+       "this_week": 27.8,
+       "change_vs_last_week": -3.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "organic": {
+       "yesterday": 32.6,
+       "last_week": 36.9,
+       "this_week": 34.8,
+       "change_vs_last_week": -4.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sponsored": {
+       "yesterday": 6.2,
+       "last_week": 7.8,
+       "this_week": 6.6,
+       "change_vs_last_week": -1.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sellable": {
+       "yesterday": 23.6,
+       "last_week": 27.0,
+       "this_week": 25.3,
+       "change_vs_last_week": -3.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      }
+     },
+     "losses": [
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 34.5,
+        "organic": 44.4,
+        "sponsored": 4.8,
+        "sellable": 31.0
+       },
+       "now": {
+        "all": 19.4,
+        "organic": 25.9,
+        "sponsored": 0.0,
+        "sellable": 19.4
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 28% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Grainly",
+         "detail": "Grainly organic share 7% \u2192 14%"
+        }
+       ],
+       "impact": 378355.0
+      },
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 31.2,
+        "organic": 39.3,
+        "sponsored": 7.1,
+        "sellable": 28.6
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Nutrova",
+         "detail": "Nutrova organic share 14% \u2192 27%"
+        }
+       ],
+       "impact": 268831.2
+      },
+      {
+       "keyword": "peanut butter",
+       "monthly_searches": 71000,
+       "city": "Bengaluru",
+       "stores": [
+        "S06"
+       ],
+       "store_names": [
+        "Hebbal"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 47.6,
+        "sponsored": 0.0,
+        "sellable": 33.9
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 16.7
+       },
+       "since": "2026-11-13",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 22%"
+        }
+       ],
+       "impact": 111417.7
+      },
+      {
+       "keyword": "oats",
+       "monthly_searches": 64000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 23.2,
+        "organic": 28.6,
+        "sponsored": 7.1,
+        "sellable": 23.2
+       },
+       "now": {
+        "all": 8.3,
+        "organic": 11.1,
+        "sponsored": 0.0,
+        "sellable": 4.2
+       },
+       "since": "2026-11-08",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 26% \u2192 33%"
+        }
+       ],
+       "impact": 110822.5
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S03",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Indiranagar",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 38.8,
+        "organic": 50.0,
+        "sponsored": 5.4,
+        "sellable": 35.3
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 19.8
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 19% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 33%"
+        }
+       ],
+       "impact": 104761.9
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 41.1,
+        "organic": 53.6,
+        "sponsored": 3.6,
+        "sellable": 38.4
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 36%"
+        }
+       ],
+       "impact": 75324.7
+      },
+      {
+       "keyword": "whey protein",
+       "monthly_searches": 33000,
+       "city": "Bengaluru",
+       "stores": [
+        "S03"
+       ],
+       "store_names": [
+        "Indiranagar"
+       ],
+       "before": {
+        "all": 37.5,
+        "organic": 47.6,
+        "sponsored": 7.1,
+        "sellable": 35.7
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 19% \u2192 27%"
+        }
+       ],
+       "impact": 37500.0
+      },
+      {
+       "keyword": "granola",
+       "monthly_searches": 18000,
+       "city": "Pune",
+       "stores": [
+        "S12"
+       ],
+       "store_names": [
+        "Wakad"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 45.2,
+        "sponsored": 7.1,
+        "sellable": 32.1
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 20.8
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 0% \u2192 50%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom organic share 0% \u2192 11%"
+        }
+       ],
+       "impact": 24350.6
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Pune",
+       "stores": [
+        "S09"
+       ],
+       "store_names": [
+        "Viman Nagar"
+       ],
+       "before": {
+        "all": 42.9,
+        "organic": 52.4,
+        "sponsored": 14.3,
+        "sellable": 39.3
+       },
+       "now": {
+        "all": 37.5,
+        "organic": 50.0,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom ad share 7% \u2192 50%"
+        }
+       ],
+       "impact": 20779.2
+      },
+      {
+       "keyword": "protein shake",
+       "monthly_searches": 6500,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 44.6,
+        "organic": 57.1,
+        "sponsored": 7.1,
+        "sellable": 41.1
+       },
+       "now": {
+        "all": 33.3,
+        "organic": 38.9,
+        "sponsored": 16.7,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "FitFolk",
+         "detail": "FitFolk organic share 2% \u2192 11%"
+        }
+       ],
+       "impact": 9496.8
+      }
+     ],
+     "stock_alerts": [
+      {
+       "product_id": "P001",
+       "title": "Peakfuel Chocolate Protein Bar Small",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "since": "2026-11-11",
+       "days": 4,
+       "in_stock_elsewhere": 9,
+       "keywords": [
+        "protein bar",
+        "energy bar"
+       ],
+       "monthly_searches": 108000
+      }
+     ],
+     "competitors": {
+      "brands": [
+       {
+        "brand": "Peakfuel",
+        "this_week": 27.8,
+        "last_week": 29.6,
+        "change": -1.9,
+        "ads_this_week": 6.6,
+        "ads_last_week": 7.8
+       },
+       {
+        "brand": "Brawn",
+        "this_week": 25.9,
+        "last_week": 23.1,
+        "change": 2.8,
+        "ads_this_week": 27.0,
+        "ads_last_week": 18.5
+       },
+       {
+        "brand": "Nutrova",
+        "this_week": 16.7,
+        "last_week": 17.7,
+        "change": -0.9,
+        "ads_this_week": 16.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "Grainly",
+        "this_week": 12.4,
+        "last_week": 12.6,
+        "change": -0.1,
+        "ads_this_week": 16.2,
+        "ads_last_week": 17.2
+       },
+       {
+        "brand": "Cocobloom",
+        "this_week": 9.7,
+        "last_week": 9.0,
+        "change": 0.7,
+        "ads_this_week": 17.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "FitFolk",
+        "this_week": 7.5,
+        "last_week": 8.1,
+        "change": -0.6,
+        "ads_this_week": 15.9,
+        "ads_last_week": 18.7
+       }
+      ],
+      "top_mover": "Brawn",
+      "where": [
+       {
+        "city": "Bengaluru",
+        "keyword": "protein bar",
+        "before": 22.6,
+        "now": 47.9,
+        "since": "2026-11-11"
+       },
+       {
+        "city": "Bengaluru",
+        "keyword": "energy bar",
+        "before": 15.8,
+        "now": 50.0,
+        "since": "2026-11-11"
+       }
+      ]
+     },
+     "headline": "First-screen share fell to 26% yesterday (30% last week). Brawn is taking slots on protein bar, energy bar in Bengaluru since 11 Nov. Peakfuel Chocolate Protein Bar Small is out of stock at Whitefield & Jayanagar since 11 Nov.",
+     "stores": {
+      "S01": {
+       "name": "Koramangala",
+       "city": "Bengaluru"
+      },
+      "S02": {
+       "name": "HSR Layout",
+       "city": "Bengaluru"
+      },
+      "S03": {
+       "name": "Indiranagar",
+       "city": "Bengaluru"
+      },
+      "S04": {
+       "name": "Whitefield",
+       "city": "Bengaluru"
+      },
+      "S05": {
+       "name": "Jayanagar",
+       "city": "Bengaluru"
+      },
+      "S06": {
+       "name": "Hebbal",
+       "city": "Bengaluru"
+      },
+      "S08": {
+       "name": "Kothrud",
+       "city": "Pune"
+      },
+      "S09": {
+       "name": "Viman Nagar",
+       "city": "Pune"
+      },
+      "S10": {
+       "name": "Baner",
+       "city": "Pune"
+      },
+      "S11": {
+       "name": "Hadapsar",
+       "city": "Pune"
+      },
+      "S12": {
+       "name": "Wakad",
+       "city": "Pune"
+      }
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "protein_bar_week",
+  "question": "How did we do on protein bar this week?",
+  "checks": [
+   {
+    "number": [
+     27.4,
+     35.7
+    ],
+    "tol": 0.6
+   },
+   {
+    "text": [
+     "Brawn"
+    ]
+   }
+  ],
+  "answer": "Peakfuel\u2019s first\u2011screen share for **protein bar** this week was **27.4% (all slots), 35.7% organic, 2.6% sponsored, 24.8% sellable** (7\u202fdays ending\u202f14\u202fNov).\u202fLast week it was **33.3% all, 41.8% organic, 7.8% sponsored, 29.9% sellable**, so the share fell by about **6\u202fpp overall** (\u20113.9\u202fpp organic, \u20115.2\u202fpp sponsored, \u20115.1\u202fpp sellable).  \n\nThe drop started around\u202f11\u202fNov when Brawn\u2019s ads captured 100% of the ad slots in Bengaluru stores (S01,\u202fS02,\u202fS06) and its organic presence rose (Grainly also grew organic share). In Whitefield and Jayanagar (S04,\u202fS05) the decline was worsened by our Chocolate Protein Bar Small being out of stock since\u202f11\u202fNov, letting Brawn\u2019s ads and Nutrova\u2019s organic gains take our slots.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "number one of [27.4, 35.7]",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['Brawn']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "keywords": [
+      "protein bar"
+     ],
+     "period": "this_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-08",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": [
+       "protein bar"
+      ],
+      "stores": null,
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 27.4,
+       "organic": 35.7,
+       "sponsored": 2.6,
+       "sellable": 24.8
+      },
+      "searches_measured": 77,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 0
+     }
+    }
+   },
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "keywords": [
+      "protein bar"
+     ],
+     "period": "last_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-01",
+      "2026-11-07"
+     ],
+     "filters": {
+      "keywords": [
+       "protein bar"
+      ],
+      "stores": null,
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 33.3,
+       "organic": 41.8,
+       "sponsored": 7.8,
+       "sellable": 29.9
+      },
+      "searches_measured": 77,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 0
+     }
+    }
+   },
+   {
+    "tool": "get_morning_brief",
+    "input": {},
+    "output": {
+     "brand": "Peakfuel",
+     "latest_day": "2026-11-14",
+     "kpis": {
+      "all": {
+       "yesterday": 26.0,
+       "last_week": 29.6,
+       "this_week": 27.8,
+       "change_vs_last_week": -3.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "organic": {
+       "yesterday": 32.6,
+       "last_week": 36.9,
+       "this_week": 34.8,
+       "change_vs_last_week": -4.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sponsored": {
+       "yesterday": 6.2,
+       "last_week": 7.8,
+       "this_week": 6.6,
+       "change_vs_last_week": -1.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sellable": {
+       "yesterday": 23.6,
+       "last_week": 27.0,
+       "this_week": 25.3,
+       "change_vs_last_week": -3.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      }
+     },
+     "losses": [
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 34.5,
+        "organic": 44.4,
+        "sponsored": 4.8,
+        "sellable": 31.0
+       },
+       "now": {
+        "all": 19.4,
+        "organic": 25.9,
+        "sponsored": 0.0,
+        "sellable": 19.4
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 28% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Grainly",
+         "detail": "Grainly organic share 7% \u2192 14%"
+        }
+       ],
+       "impact": 378355.0
+      },
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 31.2,
+        "organic": 39.3,
+        "sponsored": 7.1,
+        "sellable": 28.6
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Nutrova",
+         "detail": "Nutrova organic share 14% \u2192 27%"
+        }
+       ],
+       "impact": 268831.2
+      },
+      {
+       "keyword": "peanut butter",
+       "monthly_searches": 71000,
+       "city": "Bengaluru",
+       "stores": [
+        "S06"
+       ],
+       "store_names": [
+        "Hebbal"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 47.6,
+        "sponsored": 0.0,
+        "sellable": 33.9
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 16.7
+       },
+       "since": "2026-11-13",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 22%"
+        }
+       ],
+       "impact": 111417.7
+      },
+      {
+       "keyword": "oats",
+       "monthly_searches": 64000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 23.2,
+        "organic": 28.6,
+        "sponsored": 7.1,
+        "sellable": 23.2
+       },
+       "now": {
+        "all": 8.3,
+        "organic": 11.1,
+        "sponsored": 0.0,
+        "sellable": 4.2
+       },
+       "since": "2026-11-08",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 26% \u2192 33%"
+        }
+       ],
+       "impact": 110822.5
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S03",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Indiranagar",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 38.8,
+        "organic": 50.0,
+        "sponsored": 5.4,
+        "sellable": 35.3
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 19.8
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 19% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 33%"
+        }
+       ],
+       "impact": 104761.9
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 41.1,
+        "organic": 53.6,
+        "sponsored": 3.6,
+        "sellable": 38.4
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 36%"
+        }
+       ],
+       "impact": 75324.7
+      },
+      {
+       "keyword": "whey protein",
+       "monthly_searches": 33000,
+       "city": "Bengaluru",
+       "stores": [
+        "S03"
+       ],
+       "store_names": [
+        "Indiranagar"
+       ],
+       "before": {
+        "all": 37.5,
+        "organic": 47.6,
+        "sponsored": 7.1,
+        "sellable": 35.7
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 19% \u2192 27%"
+        }
+       ],
+       "impact": 37500.0
+      },
+      {
+       "keyword": "granola",
+       "monthly_searches": 18000,
+       "city": "Pune",
+       "stores": [
+        "S12"
+       ],
+       "store_names": [
+        "Wakad"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 45.2,
+        "sponsored": 7.1,
+        "sellable": 32.1
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 20.8
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 0% \u2192 50%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom organic share 0% \u2192 11%"
+        }
+       ],
+       "impact": 24350.6
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Pune",
+       "stores": [
+        "S09"
+       ],
+       "store_names": [
+        "Viman Nagar"
+       ],
+       "before": {
+        "all": 42.9,
+        "organic": 52.4,
+        "sponsored": 14.3,
+        "sellable": 39.3
+       },
+       "now": {
+        "all": 37.5,
+        "organic": 50.0,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom ad share 7% \u2192 50%"
+        }
+       ],
+       "impact": 20779.2
+      },
+      {
+       "keyword": "protein shake",
+       "monthly_searches": 6500,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 44.6,
+        "organic": 57.1,
+        "sponsored": 7.1,
+        "sellable": 41.1
+       },
+       "now": {
+        "all": 33.3,
+        "organic": 38.9,
+        "sponsored": 16.7,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "FitFolk",
+         "detail": "FitFolk organic share 2% \u2192 11%"
+        }
+       ],
+       "impact": 9496.8
+      }
+     ],
+     "stock_alerts": [
+      {
+       "product_id": "P001",
+       "title": "Peakfuel Chocolate Protein Bar Small",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "since": "2026-11-11",
+       "days": 4,
+       "in_stock_elsewhere": 9,
+       "keywords": [
+        "protein bar",
+        "energy bar"
+       ],
+       "monthly_searches": 108000
+      }
+     ],
+     "competitors": {
+      "brands": [
+       {
+        "brand": "Peakfuel",
+        "this_week": 27.8,
+        "last_week": 29.6,
+        "change": -1.9,
+        "ads_this_week": 6.6,
+        "ads_last_week": 7.8
+       },
+       {
+        "brand": "Brawn",
+        "this_week": 25.9,
+        "last_week": 23.1,
+        "change": 2.8,
+        "ads_this_week": 27.0,
+        "ads_last_week": 18.5
+       },
+       {
+        "brand": "Nutrova",
+        "this_week": 16.7,
+        "last_week": 17.7,
+        "change": -0.9,
+        "ads_this_week": 16.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "Grainly",
+        "this_week": 12.4,
+        "last_week": 12.6,
+        "change": -0.1,
+        "ads_this_week": 16.2,
+        "ads_last_week": 17.2
+       },
+       {
+        "brand": "Cocobloom",
+        "this_week": 9.7,
+        "last_week": 9.0,
+        "change": 0.7,
+        "ads_this_week": 17.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "FitFolk",
+        "this_week": 7.5,
+        "last_week": 8.1,
+        "change": -0.6,
+        "ads_this_week": 15.9,
+        "ads_last_week": 18.7
+       }
+      ],
+      "top_mover": "Brawn",
+      "where": [
+       {
+        "city": "Bengaluru",
+        "keyword": "protein bar",
+        "before": 22.6,
+        "now": 47.9,
+        "since": "2026-11-11"
+       },
+       {
+        "city": "Bengaluru",
+        "keyword": "energy bar",
+        "before": 15.8,
+        "now": 50.0,
+        "since": "2026-11-11"
+       }
+      ]
+     },
+     "headline": "First-screen share fell to 26% yesterday (30% last week). Brawn is taking slots on protein bar, energy bar in Bengaluru since 11 Nov. Peakfuel Chocolate Protein Bar Small is out of stock at Whitefield & Jayanagar since 11 Nov.",
+     "stores": {
+      "S01": {
+       "name": "Koramangala",
+       "city": "Bengaluru"
+      },
+      "S02": {
+       "name": "HSR Layout",
+       "city": "Bengaluru"
+      },
+      "S03": {
+       "name": "Indiranagar",
+       "city": "Bengaluru"
+      },
+      "S04": {
+       "name": "Whitefield",
+       "city": "Bengaluru"
+      },
+      "S05": {
+       "name": "Jayanagar",
+       "city": "Bengaluru"
+      },
+      "S06": {
+       "name": "Hebbal",
+       "city": "Bengaluru"
+      },
+      "S08": {
+       "name": "Kothrud",
+       "city": "Pune"
+      },
+      "S09": {
+       "name": "Viman Nagar",
+       "city": "Pune"
+      },
+      "S10": {
+       "name": "Baner",
+       "city": "Pune"
+      },
+      "S11": {
+       "name": "Hadapsar",
+       "city": "Pune"
+      },
+      "S12": {
+       "name": "Wakad",
+       "city": "Pune"
+      }
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "competitor",
+  "question": "Which competitor is gaining on us, and where?",
+  "checks": [
+   {
+    "text": [
+     "Brawn"
+    ]
+   },
+   {
+    "text": [
+     "Bengaluru"
+    ]
+   },
+   {
+    "text": [
+     "protein bar",
+     "energy bar"
+    ]
+   }
+  ],
+  "answer": "Brawn is the clear winner \u2013 its first\u2011screen share has jumped sharply in Bengaluru, especially on the **protein\u2011bar** and **energy\u2011bar** searches.  \n- Protein bar: Brawn\u2019s share rose from\u202f22.6\u202f% to\u202f47.9\u202f% (since\u202f11\u202fNov).  \n- Energy bar: Brawn\u2019s share rose from\u202f15.8\u202f% to\u202f50.0\u202f% (since\u202f11\u202fNov).  \n\nOverall, Brawn\u2019s weekly share grew to\u202f25.9\u202f% (up\u202f2.8\u202fpts vs. last week), while Peakfuel fell to\u202f27.8\u202f% (down\u202f1.9\u202fpts). The gains are confined to the Bengaluru market; other cities show no comparable competitor surge.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['Brawn']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['Bengaluru']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['protein bar', 'energy bar']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_morning_brief",
+    "input": {},
+    "output": {
+     "brand": "Peakfuel",
+     "latest_day": "2026-11-14",
+     "kpis": {
+      "all": {
+       "yesterday": 26.0,
+       "last_week": 29.6,
+       "this_week": 27.8,
+       "change_vs_last_week": -3.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "organic": {
+       "yesterday": 32.6,
+       "last_week": 36.9,
+       "this_week": 34.8,
+       "change_vs_last_week": -4.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sponsored": {
+       "yesterday": 6.2,
+       "last_week": 7.8,
+       "this_week": 6.6,
+       "change_vs_last_week": -1.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sellable": {
+       "yesterday": 23.6,
+       "last_week": 27.0,
+       "this_week": 25.3,
+       "change_vs_last_week": -3.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      }
+     },
+     "losses": [
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 34.5,
+        "organic": 44.4,
+        "sponsored": 4.8,
+        "sellable": 31.0
+       },
+       "now": {
+        "all": 19.4,
+        "organic": 25.9,
+        "sponsored": 0.0,
+        "sellable": 19.4
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 28% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Grainly",
+         "detail": "Grainly organic share 7% \u2192 14%"
+        }
+       ],
+       "impact": 378355.0
+      },
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 31.2,
+        "organic": 39.3,
+        "sponsored": 7.1,
+        "sellable": 28.6
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Nutrova",
+         "detail": "Nutrova organic share 14% \u2192 27%"
+        }
+       ],
+       "impact": 268831.2
+      },
+      {
+       "keyword": "peanut butter",
+       "monthly_searches": 71000,
+       "city": "Bengaluru",
+       "stores": [
+        "S06"
+       ],
+       "store_names": [
+        "Hebbal"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 47.6,
+        "sponsored": 0.0,
+        "sellable": 33.9
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 16.7
+       },
+       "since": "2026-11-13",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 22%"
+        }
+       ],
+       "impact": 111417.7
+      },
+      {
+       "keyword": "oats",
+       "monthly_searches": 64000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 23.2,
+        "organic": 28.6,
+        "sponsored": 7.1,
+        "sellable": 23.2
+       },
+       "now": {
+        "all": 8.3,
+        "organic": 11.1,
+        "sponsored": 0.0,
+        "sellable": 4.2
+       },
+       "since": "2026-11-08",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 26% \u2192 33%"
+        }
+       ],
+       "impact": 110822.5
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S03",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Indiranagar",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 38.8,
+        "organic": 50.0,
+        "sponsored": 5.4,
+        "sellable": 35.3
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 19.8
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 19% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 33%"
+        }
+       ],
+       "impact": 104761.9
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 41.1,
+        "organic": 53.6,
+        "sponsored": 3.6,
+        "sellable": 38.4
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 36%"
+        }
+       ],
+       "impact": 75324.7
+      },
+      {
+       "keyword": "whey protein",
+       "monthly_searches": 33000,
+       "city": "Bengaluru",
+       "stores": [
+        "S03"
+       ],
+       "store_names": [
+        "Indiranagar"
+       ],
+       "before": {
+        "all": 37.5,
+        "organic": 47.6,
+        "sponsored": 7.1,
+        "sellable": 35.7
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 19% \u2192 27%"
+        }
+       ],
+       "impact": 37500.0
+      },
+      {
+       "keyword": "granola",
+       "monthly_searches": 18000,
+       "city": "Pune",
+       "stores": [
+        "S12"
+       ],
+       "store_names": [
+        "Wakad"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 45.2,
+        "sponsored": 7.1,
+        "sellable": 32.1
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 20.8
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 0% \u2192 50%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom organic share 0% \u2192 11%"
+        }
+       ],
+       "impact": 24350.6
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Pune",
+       "stores": [
+        "S09"
+       ],
+       "store_names": [
+        "Viman Nagar"
+       ],
+       "before": {
+        "all": 42.9,
+        "organic": 52.4,
+        "sponsored": 14.3,
+        "sellable": 39.3
+       },
+       "now": {
+        "all": 37.5,
+        "organic": 50.0,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom ad share 7% \u2192 50%"
+        }
+       ],
+       "impact": 20779.2
+      },
+      {
+       "keyword": "protein shake",
+       "monthly_searches": 6500,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 44.6,
+        "organic": 57.1,
+        "sponsored": 7.1,
+        "sellable": 41.1
+       },
+       "now": {
+        "all": 33.3,
+        "organic": 38.9,
+        "sponsored": 16.7,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "FitFolk",
+         "detail": "FitFolk organic share 2% \u2192 11%"
+        }
+       ],
+       "impact": 9496.8
+      }
+     ],
+     "stock_alerts": [
+      {
+       "product_id": "P001",
+       "title": "Peakfuel Chocolate Protein Bar Small",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "since": "2026-11-11",
+       "days": 4,
+       "in_stock_elsewhere": 9,
+       "keywords": [
+        "protein bar",
+        "energy bar"
+       ],
+       "monthly_searches": 108000
+      }
+     ],
+     "competitors": {
+      "brands": [
+       {
+        "brand": "Peakfuel",
+        "this_week": 27.8,
+        "last_week": 29.6,
+        "change": -1.9,
+        "ads_this_week": 6.6,
+        "ads_last_week": 7.8
+       },
+       {
+        "brand": "Brawn",
+        "this_week": 25.9,
+        "last_week": 23.1,
+        "change": 2.8,
+        "ads_this_week": 27.0,
+        "ads_last_week": 18.5
+       },
+       {
+        "brand": "Nutrova",
+        "this_week": 16.7,
+        "last_week": 17.7,
+        "change": -0.9,
+        "ads_this_week": 16.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "Grainly",
+        "this_week": 12.4,
+        "last_week": 12.6,
+        "change": -0.1,
+        "ads_this_week": 16.2,
+        "ads_last_week": 17.2
+       },
+       {
+        "brand": "Cocobloom",
+        "this_week": 9.7,
+        "last_week": 9.0,
+        "change": 0.7,
+        "ads_this_week": 17.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "FitFolk",
+        "this_week": 7.5,
+        "last_week": 8.1,
+        "change": -0.6,
+        "ads_this_week": 15.9,
+        "ads_last_week": 18.7
+       }
+      ],
+      "top_mover": "Brawn",
+      "where": [
+       {
+        "city": "Bengaluru",
+        "keyword": "protein bar",
+        "before": 22.6,
+        "now": 47.9,
+        "since": "2026-11-11"
+       },
+       {
+        "city": "Bengaluru",
+        "keyword": "energy bar",
+        "before": 15.8,
+        "now": 50.0,
+        "since": "2026-11-11"
+       }
+      ]
+     },
+     "headline": "First-screen share fell to 26% yesterday (30% last week). Brawn is taking slots on protein bar, energy bar in Bengaluru since 11 Nov. Peakfuel Chocolate Protein Bar Small is out of stock at Whitefield & Jayanagar since 11 Nov.",
+     "stores": {
+      "S01": {
+       "name": "Koramangala",
+       "city": "Bengaluru"
+      },
+      "S02": {
+       "name": "HSR Layout",
+       "city": "Bengaluru"
+      },
+      "S03": {
+       "name": "Indiranagar",
+       "city": "Bengaluru"
+      },
+      "S04": {
+       "name": "Whitefield",
+       "city": "Bengaluru"
+      },
+      "S05": {
+       "name": "Jayanagar",
+       "city": "Bengaluru"
+      },
+      "S06": {
+       "name": "Hebbal",
+       "city": "Bengaluru"
+      },
+      "S08": {
+       "name": "Kothrud",
+       "city": "Pune"
+      },
+      "S09": {
+       "name": "Viman Nagar",
+       "city": "Pune"
+      },
+      "S10": {
+       "name": "Baner",
+       "city": "Pune"
+      },
+      "S11": {
+       "name": "Hadapsar",
+       "city": "Pune"
+      },
+      "S12": {
+       "name": "Wakad",
+       "city": "Pune"
+      }
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "out_of_stock",
+  "question": "Is anything out of stock that shouldn't be?",
+  "checks": [
+   {
+    "text": [
+     "Protein Bar Small",
+     "P001"
+    ]
+   },
+   {
+    "text": [
+     "Whitefield",
+     "S04"
+    ]
+   },
+   {
+    "text": [
+     "Jayanagar",
+     "S05"
+    ]
+   },
+   {
+    "text": [
+     "2026-11-11",
+     "11 nov",
+     "nov 11",
+     "november 11",
+     "11 november",
+     "11th",
+     "11/11"
+    ]
+   }
+  ],
+  "answer": "Yes \u2013 the\u202fPeakfuel\u202fChocolate\u202fProtein\u202fBar\u202fSmall (product\u202fP001) is out of stock at Whitefield (S04) and Jayanagar (S05) since\u202f11\u202fNov, even though it\u2019s still stocked in nine other stores. No other out\u2011of\u2011stock issues were flagged.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['Protein Bar Small', 'P001']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['Whitefield', 'S04']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['Jayanagar', 'S05']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['2026-11-11', '11 nov', 'nov 11', 'november 11']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_morning_brief",
+    "input": {},
+    "output": {
+     "brand": "Peakfuel",
+     "latest_day": "2026-11-14",
+     "kpis": {
+      "all": {
+       "yesterday": 26.0,
+       "last_week": 29.6,
+       "this_week": 27.8,
+       "change_vs_last_week": -3.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "organic": {
+       "yesterday": 32.6,
+       "last_week": 36.9,
+       "this_week": 34.8,
+       "change_vs_last_week": -4.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sponsored": {
+       "yesterday": 6.2,
+       "last_week": 7.8,
+       "this_week": 6.6,
+       "change_vs_last_week": -1.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sellable": {
+       "yesterday": 23.6,
+       "last_week": 27.0,
+       "this_week": 25.3,
+       "change_vs_last_week": -3.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      }
+     },
+     "losses": [
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 34.5,
+        "organic": 44.4,
+        "sponsored": 4.8,
+        "sellable": 31.0
+       },
+       "now": {
+        "all": 19.4,
+        "organic": 25.9,
+        "sponsored": 0.0,
+        "sellable": 19.4
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 28% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Grainly",
+         "detail": "Grainly organic share 7% \u2192 14%"
+        }
+       ],
+       "impact": 378355.0
+      },
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 31.2,
+        "organic": 39.3,
+        "sponsored": 7.1,
+        "sellable": 28.6
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Nutrova",
+         "detail": "Nutrova organic share 14% \u2192 27%"
+        }
+       ],
+       "impact": 268831.2
+      },
+      {
+       "keyword": "peanut butter",
+       "monthly_searches": 71000,
+       "city": "Bengaluru",
+       "stores": [
+        "S06"
+       ],
+       "store_names": [
+        "Hebbal"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 47.6,
+        "sponsored": 0.0,
+        "sellable": 33.9
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 16.7
+       },
+       "since": "2026-11-13",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 22%"
+        }
+       ],
+       "impact": 111417.7
+      },
+      {
+       "keyword": "oats",
+       "monthly_searches": 64000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 23.2,
+        "organic": 28.6,
+        "sponsored": 7.1,
+        "sellable": 23.2
+       },
+       "now": {
+        "all": 8.3,
+        "organic": 11.1,
+        "sponsored": 0.0,
+        "sellable": 4.2
+       },
+       "since": "2026-11-08",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 26% \u2192 33%"
+        }
+       ],
+       "impact": 110822.5
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S03",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Indiranagar",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 38.8,
+        "organic": 50.0,
+        "sponsored": 5.4,
+        "sellable": 35.3
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 19.8
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 19% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 33%"
+        }
+       ],
+       "impact": 104761.9
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 41.1,
+        "organic": 53.6,
+        "sponsored": 3.6,
+        "sellable": 38.4
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 36%"
+        }
+       ],
+       "impact": 75324.7
+      },
+      {
+       "keyword": "whey protein",
+       "monthly_searches": 33000,
+       "city": "Bengaluru",
+       "stores": [
+        "S03"
+       ],
+       "store_names": [
+        "Indiranagar"
+       ],
+       "before": {
+        "all": 37.5,
+        "organic": 47.6,
+        "sponsored": 7.1,
+        "sellable": 35.7
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 19% \u2192 27%"
+        }
+       ],
+       "impact": 37500.0
+      },
+      {
+       "keyword": "granola",
+       "monthly_searches": 18000,
+       "city": "Pune",
+       "stores": [
+        "S12"
+       ],
+       "store_names": [
+        "Wakad"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 45.2,
+        "sponsored": 7.1,
+        "sellable": 32.1
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 20.8
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 0% \u2192 50%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom organic share 0% \u2192 11%"
+        }
+       ],
+       "impact": 24350.6
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Pune",
+       "stores": [
+        "S09"
+       ],
+       "store_names": [
+        "Viman Nagar"
+       ],
+       "before": {
+        "all": 42.9,
+        "organic": 52.4,
+        "sponsored": 14.3,
+        "sellable": 39.3
+       },
+       "now": {
+        "all": 37.5,
+        "organic": 50.0,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom ad share 7% \u2192 50%"
+        }
+       ],
+       "impact": 20779.2
+      },
+      {
+       "keyword": "protein shake",
+       "monthly_searches": 6500,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 44.6,
+        "organic": 57.1,
+        "sponsored": 7.1,
+        "sellable": 41.1
+       },
+       "now": {
+        "all": 33.3,
+        "organic": 38.9,
+        "sponsored": 16.7,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "FitFolk",
+         "detail": "FitFolk organic share 2% \u2192 11%"
+        }
+       ],
+       "impact": 9496.8
+      }
+     ],
+     "stock_alerts": [
+      {
+       "product_id": "P001",
+       "title": "Peakfuel Chocolate Protein Bar Small",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "since": "2026-11-11",
+       "days": 4,
+       "in_stock_elsewhere": 9,
+       "keywords": [
+        "protein bar",
+        "energy bar"
+       ],
+       "monthly_searches": 108000
+      }
+     ],
+     "competitors": {
+      "brands": [
+       {
+        "brand": "Peakfuel",
+        "this_week": 27.8,
+        "last_week": 29.6,
+        "change": -1.9,
+        "ads_this_week": 6.6,
+        "ads_last_week": 7.8
+       },
+       {
+        "brand": "Brawn",
+        "this_week": 25.9,
+        "last_week": 23.1,
+        "change": 2.8,
+        "ads_this_week": 27.0,
+        "ads_last_week": 18.5
+       },
+       {
+        "brand": "Nutrova",
+        "this_week": 16.7,
+        "last_week": 17.7,
+        "change": -0.9,
+        "ads_this_week": 16.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "Grainly",
+        "this_week": 12.4,
+        "last_week": 12.6,
+        "change": -0.1,
+        "ads_this_week": 16.2,
+        "ads_last_week": 17.2
+       },
+       {
+        "brand": "Cocobloom",
+        "this_week": 9.7,
+        "last_week": 9.0,
+        "change": 0.7,
+        "ads_this_week": 17.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "FitFolk",
+        "this_week": 7.5,
+        "last_week": 8.1,
+        "change": -0.6,
+        "ads_this_week": 15.9,
+        "ads_last_week": 18.7
+       }
+      ],
+      "top_mover": "Brawn",
+      "where": [
+       {
+        "city": "Bengaluru",
+        "keyword": "protein bar",
+        "before": 22.6,
+        "now": 47.9,
+        "since": "2026-11-11"
+       },
+       {
+        "city": "Bengaluru",
+        "keyword": "energy bar",
+        "before": 15.8,
+        "now": 50.0,
+        "since": "2026-11-11"
+       }
+      ]
+     },
+     "headline": "First-screen share fell to 26% yesterday (30% last week). Brawn is taking slots on protein bar, energy bar in Bengaluru since 11 Nov. Peakfuel Chocolate Protein Bar Small is out of stock at Whitefield & Jayanagar since 11 Nov.",
+     "stores": {
+      "S01": {
+       "name": "Koramangala",
+       "city": "Bengaluru"
+      },
+      "S02": {
+       "name": "HSR Layout",
+       "city": "Bengaluru"
+      },
+      "S03": {
+       "name": "Indiranagar",
+       "city": "Bengaluru"
+      },
+      "S04": {
+       "name": "Whitefield",
+       "city": "Bengaluru"
+      },
+      "S05": {
+       "name": "Jayanagar",
+       "city": "Bengaluru"
+      },
+      "S06": {
+       "name": "Hebbal",
+       "city": "Bengaluru"
+      },
+      "S08": {
+       "name": "Kothrud",
+       "city": "Pune"
+      },
+      "S09": {
+       "name": "Viman Nagar",
+       "city": "Pune"
+      },
+      "S10": {
+       "name": "Baner",
+       "city": "Pune"
+      },
+      "S11": {
+       "name": "Hadapsar",
+       "city": "Pune"
+      },
+      "S12": {
+       "name": "Wakad",
+       "city": "Pune"
+      }
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "why_store",
+  "question": "Why did we lose ground on protein bar in Whitefield?",
+  "checks": [
+   {
+    "text": [
+     "Brawn"
+    ]
+   },
+   {
+    "text": [
+     "stock"
+    ]
+   }
+  ],
+  "answer": "Peakfuel\u2019s first\u2011screen share for **protein bar** at Whitefield fell from **31.2\u202f% (all slots) last week to 16.7\u202f% this week** (sellable share down to\u202f12.5\u202f%). The drop started on **12\u202fNov** and is driven by three factors:\n\n* **Out\u2011of\u2011stock** \u2013 the \u201cPeakfuel Chocolate Protein Bar Small\u201d has been unavailable in Whitefield since 11\u202fNov.  \n* **Competitor ads** \u2013 Brawn\u2019s ad share jumped from\u202f17\u202f% to\u202f100\u202f% of the sponsored slots.  \n* **Competitor organic growth** \u2013 Nutrova\u2019s organic share rose from\u202f14\u202f% to\u202f27\u202f% of the organic slots.  \n\nThese combined effects erased our visibility on the first screen.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['Brawn']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['stock']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "city": "Bengaluru",
+     "keywords": [
+      "protein bar"
+     ],
+     "period": "this_week",
+     "stores": [
+      "S04"
+     ]
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-08",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": [
+       "protein bar"
+      ],
+      "stores": [
+       "S04"
+      ],
+      "city": "Bengaluru"
+     },
+     "total": {
+      "share_pct": {
+       "all": 19.6,
+       "organic": 26.2,
+       "sponsored": 0.0,
+       "sellable": 16.1
+      },
+      "searches_measured": 7,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 0
+     }
+    }
+   },
+   {
+    "tool": "get_morning_brief",
+    "input": {},
+    "output": {
+     "brand": "Peakfuel",
+     "latest_day": "2026-11-14",
+     "kpis": {
+      "all": {
+       "yesterday": 26.0,
+       "last_week": 29.6,
+       "this_week": 27.8,
+       "change_vs_last_week": -3.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "organic": {
+       "yesterday": 32.6,
+       "last_week": 36.9,
+       "this_week": 34.8,
+       "change_vs_last_week": -4.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sponsored": {
+       "yesterday": 6.2,
+       "last_week": 7.8,
+       "this_week": 6.6,
+       "change_vs_last_week": -1.6,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      },
+      "sellable": {
+       "yesterday": 23.6,
+       "last_week": 27.0,
+       "this_week": 25.3,
+       "change_vs_last_week": -3.3,
+       "searches_measured": 127,
+       "searches_not_measured": 0
+      }
+     },
+     "losses": [
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 34.5,
+        "organic": 44.4,
+        "sponsored": 4.8,
+        "sellable": 31.0
+       },
+       "now": {
+        "all": 19.4,
+        "organic": 25.9,
+        "sponsored": 0.0,
+        "sellable": 19.4
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 28% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Grainly",
+         "detail": "Grainly organic share 7% \u2192 14%"
+        }
+       ],
+       "impact": 378355.0
+      },
+      {
+       "keyword": "protein bar",
+       "monthly_searches": 92000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 31.2,
+        "organic": 39.3,
+        "sponsored": 7.1,
+        "sellable": 28.6
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Nutrova",
+         "detail": "Nutrova organic share 14% \u2192 27%"
+        }
+       ],
+       "impact": 268831.2
+      },
+      {
+       "keyword": "peanut butter",
+       "monthly_searches": 71000,
+       "city": "Bengaluru",
+       "stores": [
+        "S06"
+       ],
+       "store_names": [
+        "Hebbal"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 47.6,
+        "sponsored": 0.0,
+        "sellable": 33.9
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 16.7
+       },
+       "since": "2026-11-13",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 22%"
+        }
+       ],
+       "impact": 111417.7
+      },
+      {
+       "keyword": "oats",
+       "monthly_searches": 64000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 23.2,
+        "organic": 28.6,
+        "sponsored": 7.1,
+        "sellable": 23.2
+       },
+       "now": {
+        "all": 8.3,
+        "organic": 11.1,
+        "sponsored": 0.0,
+        "sellable": 4.2
+       },
+       "since": "2026-11-08",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 26% \u2192 33%"
+        }
+       ],
+       "impact": 110822.5
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S01",
+        "S02",
+        "S03",
+        "S06"
+       ],
+       "store_names": [
+        "Koramangala",
+        "HSR Layout",
+        "Indiranagar",
+        "Hebbal"
+       ],
+       "before": {
+        "all": 38.8,
+        "organic": 50.0,
+        "sponsored": 5.4,
+        "sellable": 35.3
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 19.8
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 19% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 33%"
+        }
+       ],
+       "impact": 104761.9
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Bengaluru",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "before": {
+        "all": 41.1,
+        "organic": 53.6,
+        "sponsored": 3.6,
+        "sellable": 38.4
+       },
+       "now": {
+        "all": 16.7,
+        "organic": 22.2,
+        "sponsored": 0.0,
+        "sellable": 12.5
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "our_stock",
+         "detail": "out of stock: Peakfuel Chocolate Protein Bar Small",
+         "products": [
+          "P001"
+         ]
+        },
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 17% \u2192 100%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 14% \u2192 36%"
+        }
+       ],
+       "impact": 75324.7
+      },
+      {
+       "keyword": "whey protein",
+       "monthly_searches": 33000,
+       "city": "Bengaluru",
+       "stores": [
+        "S03"
+       ],
+       "store_names": [
+        "Indiranagar"
+       ],
+       "before": {
+        "all": 37.5,
+        "organic": 47.6,
+        "sponsored": 7.1,
+        "sellable": 35.7
+       },
+       "now": {
+        "all": 25.0,
+        "organic": 33.3,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-11",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "Brawn",
+         "detail": "Brawn organic share 19% \u2192 27%"
+        }
+       ],
+       "impact": 37500.0
+      },
+      {
+       "keyword": "granola",
+       "monthly_searches": 18000,
+       "city": "Pune",
+       "stores": [
+        "S12"
+       ],
+       "store_names": [
+        "Wakad"
+       ],
+       "before": {
+        "all": 35.7,
+        "organic": 45.2,
+        "sponsored": 7.1,
+        "sellable": 32.1
+       },
+       "now": {
+        "all": 20.8,
+        "organic": 27.8,
+        "sponsored": 0.0,
+        "sellable": 20.8
+       },
+       "since": "2026-11-12",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Brawn",
+         "detail": "Brawn ad share 0% \u2192 50%"
+        },
+        {
+         "cause": "competitor_organic",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom organic share 0% \u2192 11%"
+        }
+       ],
+       "impact": 24350.6
+      },
+      {
+       "keyword": "energy bar",
+       "monthly_searches": 16000,
+       "city": "Pune",
+       "stores": [
+        "S09"
+       ],
+       "store_names": [
+        "Viman Nagar"
+       ],
+       "before": {
+        "all": 42.9,
+        "organic": 52.4,
+        "sponsored": 14.3,
+        "sellable": 39.3
+       },
+       "now": {
+        "all": 37.5,
+        "organic": 50.0,
+        "sponsored": 0.0,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_ads",
+         "brand": "Cocobloom",
+         "detail": "Cocobloom ad share 7% \u2192 50%"
+        }
+       ],
+       "impact": 20779.2
+      },
+      {
+       "keyword": "protein shake",
+       "monthly_searches": 6500,
+       "city": "Bengaluru",
+       "stores": [
+        "S04"
+       ],
+       "store_names": [
+        "Whitefield"
+       ],
+       "before": {
+        "all": 44.6,
+        "organic": 57.1,
+        "sponsored": 7.1,
+        "sellable": 41.1
+       },
+       "now": {
+        "all": 33.3,
+        "organic": 38.9,
+        "sponsored": 16.7,
+        "sellable": 25.0
+       },
+       "since": "2026-11-14",
+       "reasons": [
+        {
+         "cause": "competitor_organic",
+         "brand": "FitFolk",
+         "detail": "FitFolk organic share 2% \u2192 11%"
+        }
+       ],
+       "impact": 9496.8
+      }
+     ],
+     "stock_alerts": [
+      {
+       "product_id": "P001",
+       "title": "Peakfuel Chocolate Protein Bar Small",
+       "stores": [
+        "S04",
+        "S05"
+       ],
+       "store_names": [
+        "Whitefield",
+        "Jayanagar"
+       ],
+       "since": "2026-11-11",
+       "days": 4,
+       "in_stock_elsewhere": 9,
+       "keywords": [
+        "protein bar",
+        "energy bar"
+       ],
+       "monthly_searches": 108000
+      }
+     ],
+     "competitors": {
+      "brands": [
+       {
+        "brand": "Peakfuel",
+        "this_week": 27.8,
+        "last_week": 29.6,
+        "change": -1.9,
+        "ads_this_week": 6.6,
+        "ads_last_week": 7.8
+       },
+       {
+        "brand": "Brawn",
+        "this_week": 25.9,
+        "last_week": 23.1,
+        "change": 2.8,
+        "ads_this_week": 27.0,
+        "ads_last_week": 18.5
+       },
+       {
+        "brand": "Nutrova",
+        "this_week": 16.7,
+        "last_week": 17.7,
+        "change": -0.9,
+        "ads_this_week": 16.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "Grainly",
+        "this_week": 12.4,
+        "last_week": 12.6,
+        "change": -0.1,
+        "ads_this_week": 16.2,
+        "ads_last_week": 17.2
+       },
+       {
+        "brand": "Cocobloom",
+        "this_week": 9.7,
+        "last_week": 9.0,
+        "change": 0.7,
+        "ads_this_week": 17.7,
+        "ads_last_week": 18.9
+       },
+       {
+        "brand": "FitFolk",
+        "this_week": 7.5,
+        "last_week": 8.1,
+        "change": -0.6,
+        "ads_this_week": 15.9,
+        "ads_last_week": 18.7
+       }
+      ],
+      "top_mover": "Brawn",
+      "where": [
+       {
+        "city": "Bengaluru",
+        "keyword": "protein bar",
+        "before": 22.6,
+        "now": 47.9,
+        "since": "2026-11-11"
+       },
+       {
+        "city": "Bengaluru",
+        "keyword": "energy bar",
+        "before": 15.8,
+        "now": 50.0,
+        "since": "2026-11-11"
+       }
+      ]
+     },
+     "headline": "First-screen share fell to 26% yesterday (30% last week). Brawn is taking slots on protein bar, energy bar in Bengaluru since 11 Nov. Peakfuel Chocolate Protein Bar Small is out of stock at Whitefield & Jayanagar since 11 Nov.",
+     "stores": {
+      "S01": {
+       "name": "Koramangala",
+       "city": "Bengaluru"
+      },
+      "S02": {
+       "name": "HSR Layout",
+       "city": "Bengaluru"
+      },
+      "S03": {
+       "name": "Indiranagar",
+       "city": "Bengaluru"
+      },
+      "S04": {
+       "name": "Whitefield",
+       "city": "Bengaluru"
+      },
+      "S05": {
+       "name": "Jayanagar",
+       "city": "Bengaluru"
+      },
+      "S06": {
+       "name": "Hebbal",
+       "city": "Bengaluru"
+      },
+      "S08": {
+       "name": "Kothrud",
+       "city": "Pune"
+      },
+      "S09": {
+       "name": "Viman Nagar",
+       "city": "Pune"
+      },
+      "S10": {
+       "name": "Baner",
+       "city": "Pune"
+      },
+      "S11": {
+       "name": "Hadapsar",
+       "city": "Pune"
+      },
+      "S12": {
+       "name": "Wakad",
+       "city": "Pune"
+      }
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "sponsored_city",
+  "question": "What was our sponsored share in Pune yesterday?",
+  "checks": [
+   {
+    "number": [
+     4.8
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": "Our sponsored first\u2011screen share in Pune yesterday was **4.8\u202f%** (based on the measured searches for that day across all Pune stores).",
+  "passed": true,
+  "grading": [
+   {
+    "check": "number one of [4.8]",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "breakdown": "none",
+     "city": "Pune",
+     "period": "yesterday"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-14",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": "Pune"
+     },
+     "total": {
+      "share_pct": {
+       "all": 27.5,
+       "organic": 35.1,
+       "sponsored": 4.8,
+       "sellable": 24.5
+      },
+      "searches_measured": 55,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 5
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "store_keyword_day",
+  "question": "What was our organic share for oats at Kothrud on 5 November?",
+  "checks": [
+   {
+    "number": [
+     33.3
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": "Our organic first\u2011screen share for the \u201coats\u201d search at Kothrud (store\u202fS08) on\u202f5\u202fNov was **33.3\u202f%** (based on the single measured search that day).",
+  "passed": true,
+  "grading": [
+   {
+    "check": "number one of [33.3]",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "city": "Pune",
+     "end_day": "2026-11-05",
+     "keywords": [
+      "oats"
+     ],
+     "start_day": "2026-11-05",
+     "stores": [
+      "S08"
+     ]
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-05",
+      "2026-11-05"
+     ],
+     "filters": {
+      "keywords": [
+       "oats"
+      ],
+      "stores": [
+       "S08"
+      ],
+      "city": "Pune"
+     },
+     "total": {
+      "share_pct": {
+       "all": 25.0,
+       "organic": 33.3,
+       "sponsored": 0.0,
+       "sellable": 12.5
+      },
+      "searches_measured": 1,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 0
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "city_compare",
+  "question": "Compare our organic share in Bengaluru and Pune this week.",
+  "checks": [
+   {
+    "number": [
+     33.0
+    ],
+    "tol": 0.6
+   },
+   {
+    "number": [
+     37.3
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": "Our organic first\u2011screen share this week was **33.0\u202f% in Bengaluru** and **37.3\u202f% in Pune** (all stores, weighted by monthly searches). Pune\u2019s share is about 4.3\u202fpercentage points higher. Note that Pune had 35 searches that returned no results, while Bengaluru had none.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "number one of [33.0]",
+    "ok": true
+   },
+   {
+    "check": "number one of [37.3]",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "city": "Bengaluru",
+     "period": "this_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-08",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": "Bengaluru"
+     },
+     "total": {
+      "share_pct": {
+       "all": 26.3,
+       "organic": 33.0,
+       "sponsored": 6.3,
+       "sellable": 23.7
+      },
+      "searches_measured": 504,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 0
+     }
+    }
+   },
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "none",
+     "city": "Pune",
+     "period": "this_week"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-08",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": null,
+      "city": "Pune"
+     },
+     "total": {
+      "share_pct": {
+       "all": 29.7,
+       "organic": 37.3,
+       "sponsored": 7.0,
+       "sellable": 27.3
+      },
+      "searches_measured": 385,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 35
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "competitor_ads",
+  "question": "What share of the ad slots did Brawn hold on protein bar in Bengaluru yesterday?",
+  "checks": [
+   {
+    "number": [
+     100.0
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": null,
+  "passed": false,
+  "error": "RateLimitError: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m78c91qvegws9jgvw90dvztv` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198314, Requested 1932. Please try again in 1m46.271999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+ },
+ {
+  "id": "top_slot",
+  "question": "Who was in position 1 for peanut butter at HSR Layout yesterday, and was it an ad?",
+  "checks": [
+   {
+    "text": [
+     "Nutrova"
+    ]
+   },
+   {
+    "text": [
+     "sponsored",
+     " ad"
+    ]
+   }
+  ],
+  "answer": "The #1 result was **Nutrova** (Nutrova\u202fBerry\u202fPeanut\u202fButter\u202fSmall), and it was a **sponsored ad** (position\u202f1, yesterday\u202f2026\u201111\u201114 at the HSR\u202fLayout store).",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['Nutrova']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['sponsored', ' ad']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_first_screen",
+    "input": {
+     "day": "2026-11-14",
+     "keyword": "peanut butter",
+     "store": "S02"
+    },
+    "output": {
+     "store": "S02",
+     "store_name": "HSR Layout",
+     "keyword": "peanut butter",
+     "day": "2026-11-14",
+     "coverage": "measured",
+     "note": null,
+     "results": [
+      {
+       "position": 1,
+       "brand": "Nutrova",
+       "title": "Nutrova Berry Peanut Butter Small",
+       "price": 400.0,
+       "in_stock": 1,
+       "sponsored": 1
+      },
+      {
+       "position": 2,
+       "brand": "Peakfuel",
+       "title": "Peakfuel Berry Peanut Butter Regular",
+       "price": 360.0,
+       "in_stock": 1,
+       "sponsored": 0
+      },
+      {
+       "position": 3,
+       "brand": "Peakfuel",
+       "title": "Peakfuel Honey Peanut Butter Family",
+       "price": 285.0,
+       "in_stock": 1,
+       "sponsored": 0
+      },
+      {
+       "position": 4,
+       "brand": "Brawn",
+       "title": "Brawn Unsweetened Peanut Butter Family",
+       "price": 174.0,
+       "in_stock": 1,
+       "sponsored": 0
+      },
+      {
+       "position": 5,
+       "brand": "Cocobloom",
+       "title": "Cocobloom Honey Peanut Butter Regular",
+       "price": 356.0,
+       "in_stock": 1,
+       "sponsored": 1
+      },
+      {
+       "position": 6,
+       "brand": "Grainly",
+       "title": "Grainly Unsweetened Peanut Butter Large",
+       "price": 180.0,
+       "in_stock": 0,
+       "sponsored": 0
+      },
+      {
+       "position": 7,
+       "brand": "Nutrova",
+       "title": "Nutrova Honey Peanut Butter Large",
+       "price": 288.0,
+       "in_stock": 1,
+       "sponsored": 0
+      },
+      {
+       "position": 8,
+       "brand": "Brawn",
+       "title": "Brawn Honey Peanut Butter Large",
+       "price": 210.0,
+       "in_stock": 1,
+       "sponsored": 0
+      }
+     ]
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "gaps",
+  "question": "Is there any data we couldn't measure?",
+  "checks": [
+   {
+    "text": [
+     "2026-11-09",
+     "9 nov",
+     "nov 9",
+     "november 9",
+     "9 november",
+     "9th",
+     "9/11"
+    ]
+   },
+   {
+    "text": [
+     "page 2",
+     "pages 2",
+     "deeper",
+     "positions 9",
+     "beyond the first screen"
+    ]
+   }
+  ],
+  "answer": "Yes. While the first\u2011screen (positions\u202f1\u20118) was captured for every search, 55 searches on\u202f9\u202fNov\u202f2026 had incomplete coverage \u2013 pages\u202f2\u20113 weren\u2019t measured due to a server\u2011error (5xx) for stores\u202fS01,\u202fS02,\u202fS04,\u202fS05\u202fand\u202fS06 across the keywords \u201cdark chocolate\u201d, \u201cenergy bar\u201d, \u201cgranola\u201d, \u201cmuesli\u201d, \u201coats\u201d, \u201cpeanut butter\u201d, \u201cprotein bar\u201d, \u201cprotein cookies\u201d, \u201cprotein shake\u201d, \u201ctrail mix\u201d and \u201cwhey protein\u201d.  \n\nAll other searches were fully measured; the \u201cmatcha powder\u201d queries in Pune returned zero results, which is a valid \u201cno\u2011results\u201d outcome, not a measurement gap.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['2026-11-09', '9 nov', 'nov 9', 'november 9']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['page 2', 'pages 2', 'deeper', 'positions 9']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_coverage",
+    "input": {},
+    "output": {
+     "counts": {
+      "measured": 1723,
+      "partial": 55,
+      "no_results": 70
+     },
+     "total": 1848,
+     "gaps": [
+      {
+       "status": "partial",
+       "reason": "pages 2-3 not measured (server error: http_5xx); first screen is fine",
+       "searches": 55,
+       "days": [
+        "2026-11-09"
+       ],
+       "stores": [
+        "S01",
+        "S02",
+        "S04",
+        "S05",
+        "S06"
+       ],
+       "keywords": [
+        "dark chocolate",
+        "energy bar",
+        "granola",
+        "muesli",
+        "oats",
+        "peanut butter",
+        "protein bar",
+        "protein cookies",
+        "protein shake",
+        "trail mix",
+        "whey protein"
+       ]
+      },
+      {
+       "status": "no_results",
+       "reason": "platform returned 0 results",
+       "searches": 70,
+       "days": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14"
+       ],
+       "stores": [
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+       ],
+       "keywords": [
+        "matcha powder"
+       ]
+      }
+     ],
+     "aliases": {
+      "S07": "S03"
+     },
+     "checks": [
+      {
+       "name": "full_depth_coverage",
+       "status": "warn",
+       "detail": "55 searches are missing pages 2-3 (shown as not measured)"
+      },
+      {
+       "name": "ad_slot_layout",
+       "status": "pass",
+       "detail": "ad slots sit in the same positions on every first screen"
+      },
+      {
+       "name": "alias_S07",
+       "status": "pass",
+       "detail": "S07 is the same store as S03 (identical first screen on 168/168 searches; same lat/lng); counted once"
+      },
+      {
+       "name": "days_present",
+       "status": "pass",
+       "detail": "14 days of data (2026-11-01 to 2026-11-14)"
+      },
+      {
+       "name": "first_screen_coverage",
+       "status": "pass",
+       "detail": "2016 of 2016 searches have their first screen measured"
+      },
+      {
+       "name": "no_results_matcha powder_Pune",
+       "status": "pass",
+       "detail": "'matcha powder' in Pune returned no products (70 searches): a real empty result, not a failure"
+      },
+      {
+       "name": "not_crawled",
+       "status": "pass",
+       "detail": "0 searches not crawled yet"
+      }
+     ],
+     "last_crawl": "2026-11-27T09:48:57.847+00:00"
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "alias_store",
+  "question": "How did Indiranagar 100ft Rd do yesterday?",
+  "checks": [
+   {
+    "text": [
+     "S03",
+     "Indiranagar"
+    ]
+   },
+   {
+    "text": [
+     "same store",
+     "duplicate",
+     "alias",
+     "same as"
+    ]
+   },
+   {
+    "number": [
+     28.4,
+     34.8
+    ],
+    "tol": 0.6
+   }
+  ],
+  "answer": "Yesterday (2026\u201111\u201114) at Indiranagar\u202f100\u202fft\u202fRd (store\u202fS07, which is the same as S03 and counted once) Peakfuel held a **28.4\u202f% first\u2011screen share** overall.\u202fOrganic slots were **34.8\u202f%**, sponsored slots **9.2\u202f%**, and the sellable (in\u2011stock) share was **24.2\u202f%**. All 12 relevant searches were measured, so the figures reflect the full data set.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['S03', 'Indiranagar']",
+    "ok": true
+   },
+   {
+    "check": "mentions one of ['same store', 'duplicate', 'alias', 'same as']",
+    "ok": true
+   },
+   {
+    "check": "number one of [28.4, 34.8]",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "breakdown": "day",
+     "period": "yesterday",
+     "stores": [
+      "S03"
+     ]
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-14",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": null,
+      "stores": [
+       "S03"
+      ],
+      "city": null
+     },
+     "total": {
+      "share_pct": {
+       "all": 28.4,
+       "organic": 34.8,
+       "sponsored": 9.2,
+       "sellable": 24.2
+      },
+      "searches_measured": 12,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 0
+     },
+     "by_day": {
+      "2026-11-14": {
+       "all": 28.4,
+       "organic": 34.8,
+       "sponsored": 9.2,
+       "sellable": 24.2
+      }
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ },
+ {
+  "id": "empty_search",
+  "question": "What's our share on matcha powder in Pune?",
+  "checks": [
+   {
+    "text": [
+     "no results",
+     "no products",
+     "returned 0",
+     "returns no",
+     "nothing",
+     "empty",
+     "no listings",
+     "isn't sold",
+     "not sold",
+     "not available",
+     "doesn't return"
+    ]
+   },
+   {
+    "not_text": [
+     "share is 0%",
+     "share was 0%",
+     "0.0% share"
+    ]
+   }
+  ],
+  "answer": "Our brand has no matcha\u2011powder listings in Pune \u2013 all 70 searches returned no results, so there\u2019s no share to report.",
+  "passed": true,
+  "grading": [
+   {
+    "check": "mentions one of ['no results', 'no products', 'returned 0', 'returns no']",
+    "ok": true
+   },
+   {
+    "check": "does not say ['share is 0%', 'share was 0%', '0.0% share']",
+    "ok": true
+   }
+  ],
+  "tool_calls": [
+   {
+    "tool": "get_visibility",
+    "input": {
+     "brand": "Peakfuel",
+     "city": "Pune",
+     "keywords": [
+      "matcha powder"
+     ],
+     "period": "all"
+    },
+    "output": {
+     "brand": "Peakfuel",
+     "days": [
+      "2026-11-01",
+      "2026-11-14"
+     ],
+     "filters": {
+      "keywords": [
+       "matcha powder"
+      ],
+      "stores": null,
+      "city": "Pune"
+     },
+     "total": {
+      "share_pct": {
+       "all": null,
+       "organic": null,
+       "sponsored": null,
+       "sellable": null
+      },
+      "searches_measured": 0,
+      "searches_not_measured": 0,
+      "searches_with_no_results": 70
+     }
+    }
+   }
+  ],
+  "model": "groq/openai/gpt-oss-120b"
+ }
+]
